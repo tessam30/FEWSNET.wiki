@@ -4,27 +4,27 @@
 |geographic_group               |geographic region | Southern Asia |
 |fewsnet_region                 | FEWS region | Central Asia |
 |country                        | country | Afghanistan |
-|market                         |Faizabad                                                                            |
-|cpcv2                          |8A                                                                                  |
-|cpcv2_description              |Casual Labor (unskilled, daily, without food)                                       |
-|product                        |Casual Labor (unskilled, daily, without food)                                       |
-|source_organization            |WFP VAM, Afghanistan                                                                |
-|source_document                |WFP VAM, Afghanistan                                                                |
-|collection_status              |Published                                                                           |
-|period_date                    |1/31/2008                                                                           |
-|price_type                     |Retail                                                                              |
-|product_source                 |Local                                                                               |
-|unit                           |day                                                                                 |
-|unit_type                      |Item                                                                                |
-|unit_name                      |Day                                                                                 |
-|currency                       |AFN                                                                                 |
-|status                         |Collected                                                                           |
-|value                          |180                                                                                 |
-|common_unit                    |ea                                                                                  |
-|common_currency                |USD                                                                                 |
-|exchange_rate                  |0.02021                                                                             |
-|common_unit_price              |NA                                                                                  |
-|common_currency_price          |NA                                                                                  |
+|market                         |market name | Faizabad                                                                         |
+|cpcv2                          |product code | 8A                                                                                  |
+|cpcv2_description              |product description | Casual Labor (unskilled, daily, without food)                                       |
+|product                        |product description | Casual Labor (unskilled, daily, without food)                                       |
+|source_organization            |source | WFP VAM, Afghanistan                                                                |
+|source_document                |source document | WFP VAM, Afghanistan                                                                |
+|collection_status              |published, submitted | Published                                                                           |
+|period_date                    |end of period | 1/31/2008                                                                           |
+|price_type                     |Assembly, Export, Producer, Retail, Spot, Wage, Wholesale | Retail                                                                              |
+|product_source                 |export, import, local | Local                                                                               |
+|unit                           |unit of product | day                                                                                 |
+|unit_type                      |item, weight, volume | Item                                                                                |
+|unit_name                      |name of units| Day                                                                                 |
+|currency                       |local currency code| AFN                                                                                 |
+|status                         |Collected, Missing, Historic Data, Not Available, Not Collected| Collected                                                                           |
+|value                          |value in local currency | 180                                                                                 |
+|common_unit                    |common unit to convert to | ea                                                                                  |
+|common_currency                |common currency (all USD) | USD                                                                                 |
+|exchange_rate                  |exchange rate at time of measurement | 0.02021                                                                             |
+|common_unit_price              |price in common unit, local currency | NA                                                                                  |
+|common_currency_price          |price in common unit, USD | NA                                                                                  |
 |value_one_month_ago            |190                                                                                 |
 |value_one_year_ago             |250                                                                                 |
 |value_two_years_ago            |NA                                                                                  |
