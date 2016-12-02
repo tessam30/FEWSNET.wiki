@@ -4,12 +4,12 @@
 |geographic_group               |geographic region | Southern Asia |
 |fewsnet_region                 | FEWS region | Central Asia |
 |country                        | country | Afghanistan |
-|market                         |market name | Faizabad                                                                         |
+|market                         |market name |                                                                         |
 |cpcv2                          |product code | 8A                                                                                  |
 |cpcv2_description              |product description | Casual Labor (unskilled, daily, without food)                                       |
 |product                        |product description | Casual Labor (unskilled, daily, without food)                                       |
-|source_organization            |source | WFP VAM, Afghanistan                                                                |
-|source_document                |source document | WFP VAM, Afghanistan                                                                |
+|source_organization            |source |                                                                  |
+|source_document                |source document |                                                                |
 |collection_status              |published, submitted | Published                                                                           |
 |period_date                    |end of period | 1/31/2008                                                                           |
 |price_type                     |Assembly, Export, Producer, Retail, Spot, Wage, Wholesale | Retail                                                                              |
@@ -41,12 +41,12 @@
 |datacollection                 |3886                                                                                |
 |datasourcedocument             |171                                                                                 |
 |datasourceorganization         |171                                                                                 |
-|market_id                      |549                                                                                 |
-|dataseries                     |12739                                                                               |
+|market_id                      |market id | 549                                                                                 |
+|dataseries                     | | 12739                                                                               |
 |dataseries_name                |Faizabad, Afghanistan: 8A - Casual Labor (unskilled, daily: Day: AFN: Retail: Local |
-|dataseries_specialization_type |/MarketProduct/                                                                     |
-|specialization_type            |/MarketPrice/                                                                       |
-|created                        |2015-04-13 17:46:02                                                                 |
-|modified                       |2016-11-15 04:03:38                                                                 |
-|status_changed                 |2015-04-13 17:46:02                                                                 |
-|collection_status_changed      |2014-04-28 07:48:15   
+|dataseries_specialization_type |all /MarketProduct/       |/MarketProduct/                                                              |
+|specialization_type            |all /MarketPrice/   | /MarketPrice/                                                                     |
+|created                        | |2015-04-13 17:46:02                                                                 |
+|modified                       | |2016-11-15 04:03:38                                                                 |
+|status_changed                 | |2015-04-13 17:46:02                                                                 |
+|collection_status_changed      | | 2014-04-28 07:48:15   
